@@ -1,0 +1,5 @@
+{
+  "name": "无障碍环境检测终端",
+  "description": "基于宇树Go2机器人的无障碍设施检测与人机交互App原型。",
+  "requestFramePermissions": []
+}
